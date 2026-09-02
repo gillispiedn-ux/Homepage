@@ -1,0 +1,117 @@
+body{
+  background-color:yellow;
+}
+#portfolio{
+    font-family:helvetica;
+    position: absolute;
+    right: 580px;
+    top:40px;
+    transform: rotate(10deg);
+
+}
+#name {
+    font-family: Bebas Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; 
+    letter-spacing: -4PX;
+    font-size: 50PX;
+    margin: 60px;
+
+    position:absolute;
+    right: 400px;
+    transform: rotate(10deg);
+
+
+}
+
+#project-one{
+    position: absolute;
+    top: 120px;
+    right: 450px;
+    transform: rotate(10deg);
+    font-family: helvetica;
+    font-size:11px;
+    text-align: center;
+}
+#project-one img{
+    width: 280px;
+}
+#project-one figcaption{
+    margin-top: -65px;
+}
+
+
+#project-three{
+    position: absolute;
+    top: 490px;
+    right: 250px;
+    transform: rotate(2deg);
+    font-family: helvetica;
+    font-size:11px;
+    text-align: center;
+}
+#project-three img{
+    width:200px;
+}
+
+
+#project-five{
+    transform: rotate(7deg);
+    position: absolute;
+    top: 200px;
+    right: 100px;
+    font-family: helvetica;
+    font-size:11px;
+    text-align: center;
+    
+}
+#project-five img{
+    width:190px;
+}
+
+
+#project-two{
+    position: absolute;
+    top:100px;
+    left: 20px;
+    transform: rotate(-10deg);
+    font-family: helvetica;
+    font-size:11px;
+    text-align: center;
+}
+#project-two img{
+    width:300px;
+}
+#project-two figcaption{
+    margin-top: -65px;
+}
+
+
+
+#project-four{
+    width: 220px;
+    position: absolute;
+    top: 500px;
+    left: 430px;
+    transform: rotate(-8deg);
+    font-family: helvetica;
+    font-size:11px;
+    text-align: center;
+}
+#project-four img{
+    width:220px;
+}
+
+
+#project-six{
+    position: absolute;
+    top: 100px;
+    left: 420px;
+    transform: rotate(-3deg);
+    font-family: helvetica;
+    font-size:11px;
+    text-align: center;
+}
+#project-six img{
+    width: 150px;
+}
+
+

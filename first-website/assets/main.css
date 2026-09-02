@@ -1,0 +1,26 @@
+body {
+    background-color: peachpuff;
+    font-size:20px;
+}
+
+p {
+    background-color:lightpink;
+
+    border:100px dashed hotpink;
+
+/* margin will create external space around our element */
+    margin:50px;
+
+    /* paddng is the internal spacing for our elements */
+    padding: 50px;
+}
+
+h1 {
+    color:deepskyblue;
+}
+/* in css classes are denoted by a . in front of their class name */
+.banner {
+background-color: greenyellow;
+font-style: 40px;
+text-align: center;
+}
