@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+
+img {
+    max-width: 100%;
+}
+
+
+body {
+    background-color: rgb(254, 248, 240);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    width: 80%;
+    margin: 100px auto;
+}
+
+.shape {
+    width: 90px;
+    height: 90px;
+    transition: transform 0.7s;
+}
+
+
+
+.shape1, .shape7, .shape13, .shape19 {
+    background-color: rgb(251, 179, 45);
+}
+
+.shape2, .shape8, .shape14, .shape20 {
+    background-color: pink;
+}
+
+.shape3, .shape9, .shape15 {
+    background-color: lightblue;
+}
+
+.shape4, .shape10, .shape16 {
+    background-color: rgb(164, 217, 164);
+}
+
+.shape5, .shape11, .shape17 {
+    background-color: rgb(230, 152, 230);
+}
+
+.shape6, .shape12, .shape18 {
+    background-color: rgb(253, 111, 111);
+}
+
+
+.shape1.moved, .shape7.moved,
+.shape13.moved, .shape19.moved {
+    transform: translateY(60px) rotate(90deg);
+}
+
+.shape2.moved, .shape8.moved,
+.shape14.moved, .shape20.moved {
+    transform: translateY(-70px) rotate(180deg);
+}
+
+.shape3.moved, .shape9.moved,
+.shape15.moved {
+    transform: translateX(60px) rotate(45deg);
+}
+
+.shape4.moved, .shape10.moved,
+.shape16.moved {
+    transform: translateY(80px) rotate(-90deg);
+}
+
+.shape5.moved, .shape11.moved,
+.shape17.moved {
+    transform: translateX(-50px) rotate(270deg);
+}
+
+.shape6.moved, .shape12.moved,
+.shape18.moved {
+    transform: translateY(-60px) rotate(360deg);
+}
+
+
+.shape5 {
+    width: 140px;
+    height: 60px;
+}
+
+.shape12 {
+    width: 60px;
+    height: 150px;
+}
+
+.shape18 {
+    width: 120px;
+    height: 120px;
+}
+
+.shape15 {
+    width: 115px;
+    height: 120px;
+}
+
+#reset {
+    padding: 12px 25px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

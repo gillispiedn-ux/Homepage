@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+}
+
+
+img {
+    max-width: 100%;
+}
+
+.box {
+    background-color: palevioletred;
+    border: 1px solid;
+    width: 100px;
+    height: 100px;
+    margin: 20px 0px;
+}
+
+.relative {
+    background-color: aqua;
+    position: relative;
+    top: 50px;
+    left: 20px;
+}
+
+.fixed {
+    background-color: orange;
+    position:fixed;
+    top: 0;
+    right: 0;
+    margin: 0;
+}
+
+.sticky {
+    background-color: rgb(141, 41, 141);
+    position: sticky;
+    top: 0;
+}
+
+.absolute{
+    background-color:darkolivegreen;
+    position: absolute;
+    top: 200px;
+    left: 200px;
+}
+
+.parent {
+    background-color: bisque;
+    width: 300px;
+    height: 300px;
+    position: relative;
+}
+/* absolutely positioned elements will position themselves relative to the document body unless they have a parent/container that has also been given a position value*/
+.child {
+    background-color: aquamarine;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: -50px;
+    right: -50px;
+}
+
+.smiley {
+    background-color: pink;
+    width: 200px;
+    height: 200px;
+    position: relative;
+    margin-top: 100px;
+}
+
+.eye {
+    background-color: hotpink;
+    width: 30px;
+    height: 30px;
+    border: 5px solid white;
+    position: absolute;
+    top: 50px;
+}
+
+.left {
+    left: 40px;
+}
+
+.right{
+    right: 40px;
+}
+
+.mouth {
+    background-color: hotpink;
+    width: 100px;
+    height: 40px;
+    position: absolute;
+    bottom: 40px;
+    left: 50px;
+    border-radius: 0 0 100% 100%;
+}
+
+.hat {
+    background-color: palevioletred;
+    width: 150px;
+    height: 40px;
+    position: absolute;
+    top: -30px;
+    left: 25px;
+}

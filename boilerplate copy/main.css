@@ -1,0 +1,48 @@
+img {
+    max-width: 100%;
+}
+
+.block {
+    background-color: aquamarine;
+    border: 1px solid;
+    padding: 10px;
+    margin: 10px;
+    width: 100px;
+    height: 100px;
+}
+
+.inline {
+    background-color:palevioletred;
+    border: 1px solid;
+   
+    /* margin, padding, width and height work incontistently and should be avoided when possible */
+}
+ /* inline-block combines the qualities of both block and inline allowing us to add with, height, padding and margins to inline elements */
+.inline-block{
+    background-color: orange;
+    border: 1px solid;
+    display: inline-block;
+    margin: 20px;
+    padding: 20px;
+    width: 100px;
+    height: 100px;
+}
+
+.content-box{
+    background-color: rgb(251, 110, 58);
+    width: 200px;
+    height: 200px;
+    padding: 50px;
+    border: 10px solid rgb(255, 68, 0);
+    margin: 20px;
+}
+
+.border-box{
+    background-color:rgb(185, 131, 235);
+    width: 200px;
+    height: 200px;
+    padding: 50px;
+    border: 10px solid rgb(88, 25, 147);
+    margin: 20px;
+    box-sizing: border-box;
+}

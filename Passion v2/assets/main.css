@@ -1,0 +1,45 @@
+body{
+   font-family:helvetica;
+   margin: 0%;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+figure {
+    background-color: rgb(239, 238, 238);
+    padding: 20px;
+    margin: 0;
+}
+
+
+main img {
+    width: 100%;
+}
+
+nav {
+    background-color: yellow;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    
+
+
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    justify-content:flex-start;
+}
+
+#name {
+    font-weight: bold;
+    font-size: large;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+}

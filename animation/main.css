@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+
+img {
+    max-width: 100%;
+}
+
+body{
+    margin: 0;
+
+}
+
+.box{
+background-color: yellow;
+width: 100px;
+height: 100px;
+position: relative;
+
+/* animation-name: test;
+animation-duration: 5s;
+animation-delay: 4s; */
+/* animation-iteration-count: infinite; */
+/* animation-timing-function: linear;
+animation-direction: alternate;
+animation-fill-mode: both; */
+
+animation: test 5s 2s 1 linear alternate both;
+}
+
+@keyframes test {
+0% {
+background-color: lightgreen;
+top: 0;
+}
+50% {
+    background-color: orange;
+}
+100% {
+background-color: red;
+top: 200px;
+}
+}
+
+.container{
+    background-color: pink;
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.circle{
+    background-color: antiquewhite;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    animation: pulse 1.5s infinite alternate ease;
+}
+
+@keyframes pulse {
+    0%{
+        background-color: antiquewhite;
+        scale: 1;
+    }
+    100%{
+        background-color: orange;
+        scale: 1.4;
+       
+    }
+    
+}
+
+.square{
+    background-color: antiquewhite;
+    width: 100px;
+    height: 100px;
+    animation: spin 3s infinite linear;
+}
+
+@keyframes spin { 
+0%{
+    rotate: 0;
+}
+100%{
+    rotate: 360deg;
+}
+}
+
+.mover{
+    background-color: antiquewhite;
+    width: 100px;
+    height: 40px;
+    position: absolute;
+    bottom: 0;
+    left: -100;
+    animation: move 4s infinite, scale 2s infinite alternate ease-in-out;
+   
+}
+
+@keyframes move {
+    0%{
+        left: -100px;
+    }
+    100%{
+        left: 100%;
+    }
+}
+
+@keyframes scale{
+    0%{
+        scale: 1;
+    }
+    100%{
+        scale: 2;
+    }
+}
+
+.changer{
+    background-color: antiquewhite;
+    width: 100px;
+    height: 100px;
+    transition: background 1s ease-in-out,
+    border-radius 1s, 
+    scale .1s, 
+    rotate 1s;
+}
+
+.changer:hover{
+    background-color: orange;
+    border-radius: 100%;
+    rotate: 180deg;
+}
+
+.changer:active{
+    background-color: lightblue;
+    scale:.9;
+}
+

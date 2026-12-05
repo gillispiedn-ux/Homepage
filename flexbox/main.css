@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+}
+
+
+img {
+    max-width: 100%;
+}
+
+/* 
+row flexbox - 
+    main axis = horizontal
+    cross-axis = vertical
+
+column flexbox
+    main axis = vertical
+    cross-axis = horizontal
+*/
+.container{
+    background-color: darkorange;
+    padding: 10px;
+    height: 600px;
+    display:flex;
+    /* by default flexboxes will render in the row layout */
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    /* justify-content aligns along the main-axis */
+    justify-content: space-evenly;
+
+    /* align-items aligns along the cross-axis and is used for non-wrapping flexboxes */
+    align-items: center;
+
+    /* align-content aligns along the cross-axis and is used for wrapping flexboxes */
+    align-content: center;
+
+    gap:10px;
+}
+
+.item{
+    background-color: pink;
+    border: 1px solid;
+    padding: 10px;
+    width: 200px;
+}
+
+.two-column{
+    background-color: orangered;
+    padding: 10px;
+    display: flex;
+}
+
+.column{
+    border: 1px solid;
+    padding: 10px;
+    width: 50%;
+}
